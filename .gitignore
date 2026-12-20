@@ -4,6 +4,10 @@
 node_modules/
 
 # Expo
+.github/
+.vscode/
+.env
+.gitignore
 .expo/
 dist/
 web-build/
@@ -39,3 +43,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+MOBILE_FEATURES.md
+MOBILE_SETUP.md
